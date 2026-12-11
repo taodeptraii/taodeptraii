@@ -1,16 +1,32 @@
-## Hi there 👋
+# Xin chào, mình là Trần Phương Nam 👋
 
-<!--
-**taodeptraii/taodeptraii** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Sinh viên năm 2 ngành Công nghệ thông tin tại Đại học Công nghiệp Hà Nội.
+📍 Thái Bình, Việt Nam
+🎯 Đang tìm kiếm cơ hội thực tập Cyber Security
 
-Here are some ideas to get you started:
+## Về mình
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Đang làm: sinh viên năm 2
+- 🌱 Đang học: cybersecurity
+- 📫 Liên hệ: tranphuongnam14122007@gmail.com
+## Kỹ năng
+
+- C++ cơ bản.
+- Python cơ bản.
+- SQL cơ bản.
+- Linux cơ bản.
+- Tạm biết sử dụng AI.
+- 
+
+## Dự án nổi bật
+
+Tạm chưa có
+
+## Học vấn & Thành tích
+
+- Đại học Công nghiệp Hà Nội, ngành Công nghệ thông tin đào tạo bằng tiếng anh.
+- Tạm hơi lười học.
+
+## Kết nối với mình
+
+- Email: tranphuongnam14122007@gmail.com
