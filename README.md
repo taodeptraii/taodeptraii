@@ -16,7 +16,6 @@
 - SQL cơ bản.
 - Linux cơ bản.
 - Tạm biết sử dụng AI.
-- 
 
 ## Dự án nổi bật
 
