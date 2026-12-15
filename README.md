@@ -1,31 +1,33 @@
 # Xin chào, mình là Trần Phương Nam 👋
 
-🎓 Sinh viên năm 2 ngành Công nghệ thông tin tại Đại học Công nghiệp Hà Nội.
+🎓 Sinh viên năm 2 ngành Công nghệ thông tin, Đại học Công nghiệp Hà Nội (chương trình đào tạo bằng tiếng Anh).
 📍 Thái Bình, Việt Nam
-🎯 Đang tìm kiếm cơ hội thực tập Cyber Security
+🎯 Đang tìm cơ hội thực tập Cyber Security
 
 ## Về mình
 
-- 🔭 Đang làm: sinh viên năm 2
-- 🌱 Đang học: cybersecurity
-- 📫 Liên hệ: tranphuongnam14122007@gmail.com
+- 🌱 Đang tự học an ninh mạng, định hướng cả SOC và PENTEST.
+- 📫 Liên hệ: namn131412@gmail.
+
+## Đang học
+
+- **OverTheWire Bandit**: đã qua level 10, ghi lại cách giải trong `bandit-writeups`
+- **TryHackMe**: đã hoàn thành 9 room nhập môn (Linux Fundamentals, SOC Fundamentals, What is Networking, Intro to Offensive/Defensive Security...). Đang học tiếp phần mạng và web.
+- **Nền tảng**: mạng (TCP/IP, DNS, HTTP), Linux command line, Python
+
 ## Kỹ năng
 
-- C++ cơ bản.
-- Python cơ bản.
-- SQL cơ bản.
-- Linux cơ bản.
-- Tạm biết sử dụng AI.
+- C++: đã học tới lập trình hướng đối tượng
+- Python: đang học.
+- Linux: dùng command line, phân quyền file.
+- SQL: cơ bản
 
-## Dự án nổi bật
+## Mục tiêu 3 tháng tới
 
-Tạm chưa có
-
-## Học vấn & Thành tích
-
-- Đại học Công nghiệp Hà Nội, ngành Công nghệ thông tin đào tạo bằng tiếng anh.
-- Tạm hơi lười học.
+- Hoàn thành phần Networking và Linux trong roadmap đang theo
+- Viết writeup cho Bandit và các room THM đã xong
+- Làm 2-3 script Python nhỏ (phân tích log, hash file, kiểm tra mật khẩu)
 
 ## Kết nối với mình
 
-- Email: tranphuongnam14122007@gmail.com
+- Email: namn131412@gmail.com
